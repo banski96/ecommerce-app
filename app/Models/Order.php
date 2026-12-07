@@ -20,6 +20,7 @@ class Order extends Model
         'shipping_address',
         'payment_status',
         'stripe_session_id',
+        'payment_intent_id',
     ];
 
     // relationships
